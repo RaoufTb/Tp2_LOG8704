@@ -1717,7 +1717,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 30cfea6fb0cd6a9409de922d8fbdd878, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  prefabs: []
+  prefabs:
+  - {fileID: 1147547742862483172, guid: 691ac4dfb260df44cb4bb7abf405dafb, type: 3}
+  - {fileID: 7079387194922732057, guid: 1ebb966cec4de6444bd0b859f1b7315c, type: 3}
+  - {fileID: 2236298913180472091, guid: 9e3dfd9e874551247b001e20ab274f90, type: 3}
 --- !u!1 &637151521 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 5963138107579739024, guid: 02644bbd28622410a84cf154fc436b8a, type: 3}
